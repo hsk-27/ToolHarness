@@ -1,0 +1,7 @@
+toolharness:
+  seed:
+    enabled: true
+
+logging:
+  level:
+    com.toolharness: DEBUG
